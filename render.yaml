@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: vdl-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install && pip install yt-dlp
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: FRONTEND_URL
+        sync: false
+    plan: free

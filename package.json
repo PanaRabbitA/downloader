@@ -1,0 +1,11 @@
+{
+  "name": "vdl-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend":  "cd backend && npm run dev",
+    "install:all":  "npm i --prefix frontend && npm i --prefix backend",
+    "build":        "npm run build --prefix frontend"
+  }
+}
